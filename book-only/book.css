@@ -1,0 +1,8 @@
+body{margin:0;background:#000;overflow:hidden;display:grid;place-items:center;height:100dvh}
+#book{width:min(92vw,113.7253dvh);aspect-ratio:2484/1660;touch-action:none;position:relative;--offset:25%;transition:translate .55s ease}
+
+.typeset{position:absolute;inset:0 0 0 50%;opacity:0;pointer-events:none;container-type:inline-size}
+.typeset section{position:absolute;inset:9% 2%;font-family:Georgia,SimSun,serif;color:#201d1c}
+.typeset section .falling-text__piece:nth-child(even){color:#806b70;font-size:.97em;letter-spacing:.05em}
+.typeset section .falling-text__piece:nth-child(4n+1){font-style:italic}
+.typeset section .falling-text__text{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.45em .46em;padding:.35em} .typeset section .falling-text__piece{text-align:center;white-space:pre;line-height:1.06}
